@@ -15,7 +15,6 @@
 
 - 🇲🇦 Based in Morocco.
 - 🎓 Software Engineering student at 42 School.
-- ☁️ Over 3 years of experience in DevOps and Cloud.
 - 💻 Passionate about Backend Development and System Architecture.
 - 🌱 Continuously learning and exploring new technologies.
 - 🚀 Open to new opportunities and collaborations.
